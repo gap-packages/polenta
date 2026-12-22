@@ -58,7 +58,7 @@ Section <Ref Sect="Test Files" BookName="Reference"/> of the
 <P/>
 
 If the test suite runs into an error, even though the packages
-Polycyclic and Alnuth  and  their depdendencies
+Polycyclic and Alnuth  and  their dependencies
 have been correctly installed, then please send a message
 to <C>mhorn@rptu.de</C> including the error message.
 
