@@ -1,7 +1,7 @@
 <Chapter Label="Information Messages">
 <Heading>Information Messages</Heading>
 
-It is possible to get informations about the status of the computation of the
+It is possible to get information about the status of the computation of the
 functions of Chapter <Ref Chap="Methods for matrix groups"/> of this manual.
 
 
@@ -27,9 +27,9 @@ the info level of <C>InfoPolenta</C>.
 </Item>
 
 <Item>
-  If <C>InfoLevel( InfoPolenta )</C> is equal to 1 then basic informations
+  If <C>InfoLevel( InfoPolenta )</C> is equal to 1 then basic information
   about the process are provided. For further background on the displayed
-  informations we refer to  <Cite Key="Assmann"/> (publicly available via the
+  information we refer to  <Cite Key="Assmann"/> (publicly available via the
   Internet address <URL>http://www.icm.tu-bs.de/ag_algebra/software/assmann/diploma.pdf</URL>).
 </Item>
 

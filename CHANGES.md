@@ -1,7 +1,7 @@
 This file describes changes in 'Polenta'.
 
 This file was added after the 1.2.7 release. Any information pertaining
-older Polenta versions may not be complete accurate, as it was re-created
+to older Polenta versions may not be completely accurate, as it was re-created
 from old records. If you notice anything amiss, please let us know.
 
 ## 1.3.11 (2025-04-10)
@@ -64,7 +64,7 @@ from old records. If you notice anything amiss, please let us know.
 - Added GPL license text
 - Added this CHANGES file
 - Fixed bug in POL_KroneckerProduct (used by the examples)
-- Added Max Horn as addition package maintainer; removed outdated
+- Added Max Horn as additional package maintainer; removed outdated
   email address for Bjoern Assmann and removed his maintainer flag
   (at least for the time being, due to lack of time on his part)
 - Removed references to KANT / KASH -- which is a dependency of

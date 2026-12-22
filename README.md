@@ -14,12 +14,12 @@ Then:
   - If $G$ is polycyclic, then we can determine a polycyclic
     presentation for $G$.
     
-A group $G$ which is given by a polycyclic presentations can be
+A group $G$ which is given by a polycyclic presentation can be
 largely investigated by algorithms implemented in the GAP-package
 Polycyclic. For example we can determine if $G$ is torsion-free and
 calculate the torsion subgroup. Further we can compute the derived
-series and the Hirschlength of the group $G$. Also various methods
-for computations with subgroups, factorsgroups and extensions are
+series and the Hirsch length of the group $G$. Also various methods
+for computations with subgroups, factor groups and extensions are
 available.
 
 As a by-product, the Polenta package provides some functionality to
@@ -36,7 +36,7 @@ so normally there should be no need to install it separately.
 
 If by any chance it is not part of your GAP distribution, then this
 package is available at <https://gap-packages.github.io/polenta/>
-in form of a gzipped tar-archive.
+in the form of a gzipped tar-archive.
 The standard method is to unpack the package into the `pkg`
 directory  of your GAP distribution.  This will create a `polenta`
 subdirectory. For other non-standard options please refer to the
@@ -68,7 +68,7 @@ For more details on  Test Files see Section 7.9 of the GAP Reference
 Manual.
 
 If the test suite runs into an error, even though the packages
-Polycyclic and Alnuth and their depdendencies have been correctly
+Polycyclic and Alnuth and their dependencies have been correctly
 installed, then please send a message to <mhorn@rptu.de>
 including the error message.
    
@@ -77,7 +77,7 @@ Author / Maintainer
 ===================
  
 The Polenta package was originally written by Bjoern Assmann,
-who remains his principal author.
+who remains its principal author.
 
 It is currently being maintained by Max Horn <mhorn@rptu.de>.
 
